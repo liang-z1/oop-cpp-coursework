@@ -1,0 +1,10 @@
+﻿*.exe
+*.obj
+*.o
+*.out
+Debug/
+Release/
+.vs/
+*.user
+bin/
+obj/
